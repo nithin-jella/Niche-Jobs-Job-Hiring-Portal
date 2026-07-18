@@ -1,6 +1,6 @@
 # Niche Jobs — Job Hiring Portal (DBMS Project)
 
-A full-stack **Job Hiring Portal** built with PHP and MySQL, developed as a DBMS course project by **Group 7**. The platform connects **job seekers (employees)** and **companies (employers)** through job postings, applications, CV/profile management, and PDF certificate generation.
+A full-stack **Job Hiring Portal** built with PHP and MySQL. The platform connects **job seekers (employees)** and **companies (employers)** through job postings, applications, CV/profile management, and PDF certificate generation.
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![PHP](https://img.shields.io/badge/PHP-7%2B-777bb4)
@@ -163,9 +163,7 @@ Two files under `JobHiring_Portal/constants/` hold environment-specific settings
 - **Employees** complete their profile under the employee dashboard, then apply to jobs from `job-list.php` / `explore-job.php`.
 - **Employers** post jobs from the employer dashboard (`post-job.php`) and review applicants (`view-applicants.php`).
 
-## Team
 
-Built by **Group 7** as a Database Management Systems course project.
 
 ## License
 

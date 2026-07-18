@@ -18,7 +18,6 @@ A full-stack **Job Hiring Portal** built with PHP and MySQL. The platform connec
 - [Getting Started](#getting-started)
 - [Configuration](#configuration)
 - [Usage](#usage)
-- [Team](#team)
 - [License](#license)
 
 ---

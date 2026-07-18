@@ -1,8 +1,9 @@
-# Niche Jobs — Job Hiring Portal (DBMS Project)
+# Niche Jobs — Job Hiring Portal 
 
 A full-stack **Job Hiring Portal** built with PHP and MySQL. The platform connects **job seekers (employees)** and **companies (employers)** through job postings, applications, CV/profile management, and PDF certificate generation.
 
-<img width="2760" height="1160" alt="niche_jobs_logo_banner" src="https://github.com/user-attachments/assets/8fa6b878-a453-49fb-922f-6d8e6863123c" />
+<img width="1983" height="793" alt="niche" src="https://github.com/user-attachments/assets/fe01e919-ab90-4c76-8a37-acbaaf6f3630" />
+
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![PHP](https://img.shields.io/badge/PHP-7%2B-777bb4)

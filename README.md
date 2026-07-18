@@ -70,6 +70,8 @@ The schema is normalized around 14 core tables, including:
 Diagrams are in [`docs/`](docs/):
 
 - **ER Diagram** — [`docs/er-diagram.jpeg`](docs/er-diagram.jpeg)
+<img width="1374" height="1145" alt="erd diagram" src="https://github.com/user-attachments/assets/0f077b37-8116-4a0a-9727-c6d4c974286c" />
+
 - **Relational Schema Diagram** — [`docs/relational-diagram.png`](docs/relational-diagram.png)
 
 The full SQL dump (schema + sample data) used to set up the database is at [`JobHiring_Portal/Database/job_portal.sql`](JobHiring_Portal/Database/job_portal.sql).

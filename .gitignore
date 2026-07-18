@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# PHP / server
+*.log
+vendor/
+
+# Archives (don't commit zipped copies of the source)
+*.zip
+
+# Local environment overrides
+.env
